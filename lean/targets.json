@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-111414-A6EF-StandardCombinatorialFourSphereRecognition",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f65cec0d741cbf241003859c7dc83b0084cea2afe72ed55ce426b25b66bbfa5b",
+      "source": {
+        "revision": "9dd53adbd72893dd2835c22c6fc9a38e7bbbd919",
+        "path": "README.md",
+        "sha256": "6c54951c8efca34d549793d9574df9212c60f9e736f082e335cada834086b4ce",
+        "authors": [
+          "Open Problem Garden (rybu)"
+        ],
+        "locator": "Open Problem Garden, node 37161, Problem",
+        "prior_credit": "The Garden credits Novikov. MacManus and Vankov explicitly leave the smooth four-sphere case open after proving topological unrecognizability."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there an algorithm deciding whether a triangulated closed four-manifold is combinatorially equivalent to the standard $S^4$?",
+          "title": "Recognizing the standard combinatorial four-sphere",
+          "value": "Can a terminating test detect precisely the standard PL sphere?"
+        },
+        "zh": {
+          "statement": "能否用算法判定给定的闭四维流形三角剖分是否与标准 $S^4$ 组合等价？",
+          "title": "标准组合四维球面的识别问题",
+          "value": "能否用总会停机的算法准确识别标准分片线性球面？"
+        }
+      }
+    }
+  }
 }

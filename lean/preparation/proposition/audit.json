@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "只枚举变换会漏掉否例的停机",
+      "clause": "algorithm",
+      "conclusion": "问判定程序存在性，未假定答案",
+      "definitions": "可计算谓词要求特征函数全可计算",
+      "dependencies": "可计算性由数学库递归论模块解释",
+      "hypotheses": "嵌套自然数有限表具有有效编码",
+      "nonvacuity": "单形边界可直接编码为输入例子",
+      "quantifiers": "存在同一判别谓词对所有列表运行",
+      "scope_and_credit": "保留原问题的开放性与算法要求",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "空表不合格，孤立四单形也有边界",
+      "clause": "input",
+      "conclusion": "顶点星为四球邻域，排除边界奇点",
+      "definitions": "去重后每个面五点且点链接为三球面",
+      "dependencies": "链接从含该点的极大面逐个删点获得",
+      "hypotheses": "正确性仅要求在闭组合四流形上成立",
+      "nonvacuity": "五维单形边界六个极大面均五点",
+      "quantifiers": "每个输入的所有极大面和顶点受检",
+      "scope_and_credit": "使用原题有限无边界三角剖分约定",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "单点一侧允许插入或删去一个顶点",
+      "clause": "moves",
+      "conclusion": "交换两集给出逆步，闭包允许有限连接",
+      "definitions": "两集共六点，逐个删除一侧顶点后互换",
+      "dependencies": "双星变换定理解释闭流形上的等价",
+      "hypotheses": "剩余面不得含任一整集，故链接恰当",
+      "nonvacuity": "在一个极大面内部加入新顶点可行",
+      "quantifiers": "每步存在一对非空不交点集和公共剩余面",
+      "scope_and_credit": "沿用讨论中明确选用的组合等价关系",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "不连通两球的并不可能变成单球",
+      "clause": "test",
+      "conclusion": "接受蕴含可达，可达亦必须接受",
+      "definitions": "逻辑等价连接算法输出与球面可达性",
+      "dependencies": "四流形输入检验可先用三球面算法完成",
+      "hypotheses": "任意不合格列表上仍停机但答案自由",
+      "nonvacuity": "单球和两球的并分别提供正反输入",
+      "quantifiers": "同一判据对每个合格编码给出双向保证",
+      "scope_and_credit": "保留原题是否二字所要求的完备判定",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "起点等于标准边界时零次变换即满足",
+      "clause": "sphere",
+      "conclusion": "有限路径终点恰为标准组合四球面",
+      "definitions": "六点集逐点删除得到五维单形边界",
+      "dependencies": "重标号可沿路径搬运并吸收进终点",
+      "hypotheses": "目标与变换的维数均固定在四维",
+      "nonvacuity": "标号取零至五直接生成六个极大面",
+      "quantifiers": "允许存在任选六个不同自然数标号",
+      "scope_and_credit": "识别标准分片线性球面，未弱化为同胚",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "dbbc33fbd9ea5c1c3f45da23500708587774589b5e66774e4661d04500e84b15",
+  "repository": "lean4human/L4H-20261216-111414-A6EF-StandardCombinatorialFourSphereRecognition",
+  "reviewer_operation": "site-review-dpT4QPGVgtmoKGgpA9DJyN5G0qyvxrbu-Y12rT7nBIY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核对主问题的所有输入与判定方向。有限嵌套列表给出非空纯四维复形，逐顶点的三球面链接保证闭组合流形。统一的全可计算谓词恰好识别经有限次双星变换到标准四球面者，保留任意标号。",
+  "source_digest": "6c54951c8efca34d549793d9574df9212c60f9e736f082e335cada834086b4ce",
+  "target_id": "proposition"
+}

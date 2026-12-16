@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "f65cec0d741cbf241003859c7dc83b0084cea2afe72ed55ce426b25b66bbfa5b",
-      "source": {
-        "revision": "9dd53adbd72893dd2835c22c6fc9a38e7bbbd919",
-        "path": "README.md",
-        "sha256": "6c54951c8efca34d549793d9574df9212c60f9e736f082e335cada834086b4ce",
-        "authors": [
-          "Open Problem Garden (rybu)"
-        ],
-        "locator": "Open Problem Garden, node 37161, Problem",
-        "prior_credit": "The Garden credits Novikov. MacManus and Vankov explicitly leave the smooth four-sphere case open after proving topological unrecognizability."
-      },
       "reading": {
         "en": {
           "statement": "Is there an algorithm deciding whether a triangulated closed four-manifold is combinatorially equivalent to the standard $S^4$?",
@@ -35,7 +23,43 @@
           "title": "标准组合四维球面的识别问题",
           "value": "能否用总会停机的算法准确识别标准分片线性球面？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty list fails the promise. A total predicate may answer arbitrarily off the promise. The promise itself is decidable by testing vertex links. Components need not be specified, since disconnected inputs can be rejected.",
+        "correspondence": {
+          "conclusion": "Existence of a computable predicate agreeing with sphere recognition on every promised input.",
+          "correspondence": "A simplex boundary has d+2 vertices and one facet for each possible omitted vertex. Finite reachability includes zero moves. Lickorish's formulation of Pachner's theorem identifies this reachability up to labels with PL homeomorphism.",
+          "definitions": "A code is a list of lists of natural numbers naming facets. Order and repetitions disappear on decoding. Each facet has d+1 distinct vertices. For a vertex, remove it from each incident facet to get the link. Closedness requires a nonempty pure complex and sphere links at all vertices. A move exchanges the facets containing A for those containing B. Every other facet contains neither A nor B as a subset, so the link of A is exactly the boundary of B and B is absent. Swapping A and B reverses the move. Each simplicial relabeling extends on its finite support to a permutation of the naturals. Transport all later moves by the inverse permutation to absorb relabelings into the freely labeled endpoint.",
+          "hypotheses": "Input a finite list of facets of a closed combinatorial four-manifold. Test equivalence by Pachner moves up to vertex names. The target triangulation is the boundary of a five-simplex.",
+          "reviewer": "site-review-dpT4QPGVgtmoKGgpA9DJyN5G0qyvxrbu-Y12rT7nBIY",
+          "scope": "The smooth formulation uses the unique compatible smoothing up to diffeomorphism. Corollary E concerns homeomorphism. Its proof does not identify the induced smooth structure on the homotopy spheres with the standard one. Corollary F concerns the product of two two-spheres.",
+          "source_statement": "Is there an algorithm deciding whether a triangulated closed four-manifold is combinatorially equivalent to the standard $S^4$?"
+        },
+        "dependencies": "Mathlib computable predicates on nested lists, finite sets of facets and reflexive transitive closure.",
+        "domains": "Input a finite list of facets of a closed combinatorial four-manifold. Test equivalence by Pachner moves up to vertex names. The target triangulation is the boundary of a five-simplex.",
+        "evidence": {
+          "audit_sha256": "c636f4675b0b6edfdbce7c905641989f0eb90d6d2626bd1789c9a35bc596546c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "dbbc33fbd9ea5c1c3f45da23500708587774589b5e66774e4661d04500e84b15"
+        },
+        "nonvacuity": "The boundary of a five-simplex satisfies the promise and needs zero moves. Two disjoint copies satisfy the link conditions and cannot form a single sphere.",
+        "preparer": "site-publication-9dd53adbd72893dd2835c22c6fc9a38e7bbbd919",
+        "reviewer": "site-review-dpT4QPGVgtmoKGgpA9DJyN5G0qyvxrbu-Y12rT7nBIY",
+        "source_sha256": "6c54951c8efca34d549793d9574df9212c60f9e736f082e335cada834086b4ce",
+        "target_digest": "f65cec0d741cbf241003859c7dc83b0084cea2afe72ed55ce426b25b66bbfa5b"
+      },
+      "source": {
+        "authors": [
+          "Open Problem Garden (rybu)"
+        ],
+        "locator": "Open Problem Garden, node 37161, Problem",
+        "path": "README.md",
+        "prior_credit": "The Garden credits Novikov. MacManus and Vankov explicitly leave the smooth four-sphere case open after proving topological unrecognizability.",
+        "revision": "9dd53adbd72893dd2835c22c6fc9a38e7bbbd919",
+        "sha256": "6c54951c8efca34d549793d9574df9212c60f9e736f082e335cada834086b4ce"
+      },
+      "state": "ready",
+      "target_digest": "f65cec0d741cbf241003859c7dc83b0084cea2afe72ed55ce426b25b66bbfa5b"
     }
   }
 }
